@@ -547,4 +547,4 @@ PUT http://localhost:8083/payer/requests/1/reject
 * Spring Boot Microservices
 * MySQL Persistence
 * REST-Based Service Communication
-
+* End-to-End Authorization Lifecycle
